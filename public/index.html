@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Game Launcher</title>
+  <style>
+    body {
+      background: #111;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 100px;
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 20px;
+      cursor: pointer;
+      border-radius: 10px;
+      border: none;
+      background: #00a2ff;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <h1>Cloud Gaming Launcher</h1>
+
+  <button onclick="launchGFN()">
+    Launch GeForce NOW
+  </button>
+
+  <script>
+    function launchGFN() {
+      const win = window.open("about:blank", "_blank");
+
+      if (win) {
+        win.location.href = "https://play.geforcenow.com";
+      }
+    }
+  </script>
+</body>
+</html>
